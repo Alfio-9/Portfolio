@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solstice Roasters — Specialty Coffee &amp; Tasting Bar</title>
+  <meta
+    name="description"
+    content="Small-batch specialty coffee roasted daily in Milan. Visit our tasting bar, explore single-origin beans, or book a weekend cupping session."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Solstice Roasters Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Solstice</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#origins" class="nav-link">Origins</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#story" class="nav-link">Our Craft</a>
+        <a href="#visit" class="nav-link">Visit Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#visit" class="btn btn-primary">Book a tasting</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#origins" class="mobile-link">Origins</a>
+        <a href="#menu" class="mobile-link">Menu</a>
+        <a href="#story" class="mobile-link">Our Craft</a>
+        <a href="#visit" class="mobile-link">Visit Us</a>
+        <a href="#visit" class="btn btn-primary btn-full">Book a tasting</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Small-Batch Roastery · Est. 2021</span>
+          <h1 class="hero-title">
+            Slow-roasted mornings, <em>crafted</em> from single-origin harvests.
+          </h1>
+          <p class="hero-subtitle">
+            We partner directly with family-owned farms in Ethiopia, Colombia, and Guatemala—roasting in micro-lots every Tuesday and Friday for peak sweetness and clarity.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary btn-lg">Explore the menu</a>
+            <a href="#origins" class="btn btn-outline btn-lg">Current harvests</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <strong>100%</strong>
+              <span>Traceable lots</span>
+            </div>
+            <div>
+              <strong>48h</strong>
+              <span>Roast-to-bar</span>
+            </div>
+            <div>
+              <strong>4.9 ★</strong>
+              <span>620+ local reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Visual Composition (Pure CSS/SVG) -->
+        <div class="hero-visual" aria-label="Featured Roastery Card">
+          <div class="roast-card">
+            <div class="roast-card-top">
+              <span class="lot-tag">Lot #042 · Limited</span>
+              <span class="roast-level">Light–Medium</span>
+            </div>
+            <div class="cup-illustration" aria-hidden="true">
+              <svg viewBox="0 0 180 180" fill="none">
+                <circle cx="90" cy="90" r="78" fill="#EFE7DA" />
+                <circle cx="90" cy="90" r="56" fill="#3C2415" />
+                <circle cx="90" cy="90" r="48" fill="#5C3822" />
+                <path
+                  d="M68 88C75 74 105 74 112 88C105 102 75 102 68 88Z"
+                  fill="#E8D8C3"
+                  opacity="0.9"
+                />
+                <path
+                  d="M84 88C87 82 93 82 96 88C93 94 87 94 84 88Z"
+                  fill="#5C3822"
+                />
+              </svg>
+            </div>
+            <div class="roast-card-info">
+              <h2>Yirgacheffe Worka</h2>
+              <p>Washed · 2,100 masl · Jasmine, Bergamot &amp; White Peach</p>
+              <div class="roast-card-footer">
+                <span class="price-tag">€16.50 / 250g</span>
+                <a href="#visit" class="text-link">Reserve bag →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single-Origin Showcase -->
+    <section class="section section-tint" id="origins">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Seasonal Roasts</span>
+          <h2 class="section-title">Three harvests on bar this month</h2>
+          <p class="section-subtitle">
+            Every bag includes roast date, farm altitude, and our recommended brew recipe.
+          </p>
+        </div>
+
+        <div class="origins-grid">
+          <article class="origin-card">
+            <div class="origin-meta">
+              <span class="origin-country">Ethiopia</span>
+              <span class="process-pill">Washed</span>
+            </div>
+            <h3>Worka Sakaro</h3>
+            <p class="tasting-notes">Jasmine · Bergamot · White Peach</p>
+            <p class="origin-desc">
+              Bright, tea-like body with a delicate floral aroma. Ideal for V60 and Chemex pour-over.
+            </p>
+            <div class="origin-footer">
+              <span>2,100m</span>
+              <strong>€16.50</strong>
+            </div>
+          </article>
+
+          <article class="origin-card">
+            <div class="origin-meta">
+              <span class="origin-country">Colombia</span>
+              <span class="process-pill">Honey Process</span>
+            </div>
+            <h3>Huila El Paraíso</h3>
+            <p class="tasting-notes">Caramel · Blood Orange · Milk Chocolate</p>
+            <p class="origin-desc">
+              Silky, balanced sweetness with vibrant citrus acidity. Shines as both espresso and flat white.
+            </p>
+            <div class="origin-footer">
+              <span>1,850m</span>
+              <strong>€15.00</strong>
+            </div>
+          </article>
+
+          <article class="origin-card">
+            <div class="origin-meta">
+              <span class="origin-country">Guatemala</span>
+              <span class="process-pill">Natural</span>
+            </div>
+            <h3>Antigua Bella Vista</h3>
+            <p class="tasting-notes">Roasted Hazelnut · Fig · Dark Cocoa</p>
+            <p class="origin-desc">
+              Rich, syrupy mouthfeel with lingering cocoa warmth. Crafted for moka pot and classic espresso.
+            </p>
+            <div class="origin-footer">
+              <span>1,650m</span>
+              <strong>€14.50</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Filterable Menu -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Tasting Bar</span>
+          <h2 class="section-title">Daily café menu</h2>
+          <p class="section-subtitle">
+            Prepared to order with organic oat or local alpine whole milk, alongside sourdough pastries baked at dawn.
+          </p>
+
+          <div class="menu-filters" role="tablist" aria-label="Menu categories">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-filter="espresso" role="tab" aria-selected="false">
+              Espresso Bar
+            </button>
+            <button type="button" class="filter-btn" data-filter="filter" role="tab" aria-selected="false">
+              Hand-Brewed
+            </button>
+            <button type="button" class="filter-btn" data-filter="bakery" role="tab" aria-selected="false">
+              Bakery
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-item" data-category="espresso">
+            <div class="menu-item-head">
+              <h3>Single-Origin Espresso</h3>
+              <span class="menu-price">€2.50</span>
+            </div>
+            <p>Double ristretto pulled at 9 bars using our Huila El Paraíso harvest.</p>
+          </article>
+
+          <article class="menu-item" data-category="espresso">
+            <div class="menu-item-head">
+              <h3>Velvet Flat White</h3>
+              <span class="menu-price">€3.80</span>
+            </div>
+            <p>18g double espresso with micro-foamed alpine milk or barista oat milk.</p>
+          </article>
+
+          <article class="menu-item" data-category="filter">
+            <div class="menu-item-head">
+              <h3>V60 Pour-Over</h3>
+              <span class="menu-price">€4.50</span>
+            </div>
+            <p>Hand-poured 250ml carafe highlighting floral and stone-fruit clarity.</p>
+          </article>
+
+          <article class="menu-item" data-category="filter">
+            <div class="menu-item-head">
+              <h3>16-Hour Cold Brew</h3>
+              <span class="menu-price">€4.20</span>
+            </div>
+            <p>Slow-steeped over filtered ice for a smooth, chocolate-forward finish.</p>
+          </article>
+
+          <article class="menu-item" data-category="bakery">
+            <div class="menu-item-head">
+              <h3>Cardamom Morning Bun</h3>
+              <span class="menu-price">€3.90</span>
+            </div>
+            <p>Laminated brioche knotted with freshly ground green cardamom and orange zest.</p>
+          </article>
+
+          <article class="menu-item" data-category="bakery">
+            <div class="menu-item-head">
+              <h3>Brown-Butter Almond Croissant</h3>
+              <span class="menu-price">€4.20</span>
+            </div>
+            <p>Twice-baked sourdough croissant filled with toasted almond frangipane.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Craft / Story -->
+    <section class="section section-tint" id="story">
+      <div class="container story-grid">
+        <div class="story-card">
+          <span class="eyebrow">Roastery Philosophy</span>
+          <h2 class="section-title">Direct trade, transparent roasting</h2>
+          <p>
+            Great coffee shouldn’t feel intimidating. Whether you’re picking up your first bag of whole beans or dialing in an espresso machine at home, our baristas are always happy to share brew ratios and grind tips.
+          </p>
+          <ul class="craft-list">
+            <li>Zero-plastic compostable 250g &amp; 1kg pouches</li>
+            <li>Direct farm-gate pricing 40% above Fair Trade</li>
+            <li>Weekly Saturday morning public cupping at 10:00</li>
+          </ul>
+        </div>
+
+        <div class="hours-card">
+          <h3>Opening Hours</h3>
+          <dl class="hours-list">
+            <div>
+              <dt>Monday – Friday</dt>
+              <dd>07:30 – 18:30</dd>
+            </div>
+            <div>
+              <dt>Saturday</dt>
+              <dd>08:30 – 19:00</dd>
+            </div>
+            <div>
+              <dt>Sunday</dt>
+              <dd>09:00 – 16:00</dd>
+            </div>
+          </dl>
+          <p class="address-note">
+            Via Brera 28, Milano · Courtyard seating &amp; quiet Wi-Fi corner
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tasting Reservation Form -->
+    <section class="section" id="visit">
+      <div class="container">
+        <div class="reservation-box">
+          <div class="reservation-copy">
+            <span class="eyebrow">Weekend Cupping</span>
+            <h2 class="section-title">Reserve a seat at our tasting table</h2>
+            <p>
+              Join our head roaster every Saturday for a 45-minute guided tasting of four seasonal origins. Free for local guests, limited to 8 seats.
+            </p>
+          </div>
+
+          <form class="reservation-form" id="tastingForm">
+            <div class="form-row">
+              <label for="guestName">Full name</label>
+              <input id="guestName" name="name" type="text" placeholder="Giulia Moretti" required />
+            </div>
+            <div class="form-row">
+              <label for="guestEmail">Email address</label>
+              <input id="guestEmail" name="email" type="email" placeholder="giulia@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="guestSeats">Seats</label>
+              <select id="guestSeats" name="seats">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Request tasting spot</button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Solstice</span>
+        </a>
+        <p class="footer-note">Small-batch specialty coffee &amp; sourdough bakery.</p>
+      </div>
+      <div class="footer-meta">
+        <span>&copy; 2026 Solstice Roasters · Portfolio Demo Project</span>
+        <span>Built with semantic HTML5 &amp; CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

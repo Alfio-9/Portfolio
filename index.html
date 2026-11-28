@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alfy — Frontend &amp; UI Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Alfy — Frontend & UI Developer specializing in clean HTML5, modern CSS3, responsive bug fixes, and high-converting landing pages."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/jpeg" href="./alfy_logo.jpg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="./alfy_logo.jpg" alt="Alfy logo" class="brand-avatar" />
+        <span class="brand-text">
+          <strong>Alfy</strong>
+          <span>Frontend &amp; UI Developer</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Portfolio navigation">
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="availability-pill">
+          <span class="dot" aria-hidden="true"></span>
+          Available for freelance projects on Fiverr
+        </span>
+        <h1>Clean, fast &amp; responsive websites built with precision.</h1>
+        <p class="hero-subtitle">
+          Hi, I’m <strong>Alfy</strong>—a Computer Science student and Frontend UI Developer. I craft modern landing pages, convert Figma/Canva designs into pixel-accurate HTML &amp; CSS, and fix tricky responsive layout bugs.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Live Demos</a>
+          <a href="#services" class="btn btn-secondary">What I Do</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Selected Work</span>
+          <h2>Live Interactive Demos</h2>
+          <p>Click any project below to inspect the live layout, typography, and mobile responsiveness.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-preview preview-dark" aria-hidden="true">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-hero-dark">
+                <div class="mock-pill">SaaS Analytics</div>
+                <div class="mock-line lg"></div>
+                <div class="mock-line sm"></div>
+                <div class="mock-grid-3">
+                  <div></div><div></div><div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">Dark Mode SaaS</span>
+                <span class="stack">HTML5 · CSS3 · JS</span>
+              </div>
+              <h3>Kinetix — Developer Analytics</h3>
+              <p>
+                Modern dark-mode SaaS landing page featuring a custom CSS dashboard mockup, Bento Grid features, and interactive Monthly/Annual pricing toggle.
+              </p>
+              <a href="./01-kinetix-saas-dark/index.html" class="project-link">
+                Open Live Demo →
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-preview preview-light" aria-hidden="true">
+              <div class="mock-bar light"><span></span><span></span><span></span></div>
+              <div class="mock-hero-light">
+                <div class="mock-text-col">
+                  <div class="mock-pill warm">Editorial Light</div>
+                  <div class="mock-line dark lg"></div>
+                  <div class="mock-line dark sm"></div>
+                </div>
+                <div class="mock-circle"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">Local / Editorial</span>
+                <span class="stack">HTML5 · CSS3 · JS</span>
+              </div>
+              <h3>Solstice — Specialty Roasters</h3>
+              <p>
+                Warm editorial website for an artisan coffee roastery with serif typography pairing, filterable café menu, and tasting reservation form.
+              </p>
+              <a href="./02-solstice-coffee-light/index.html" class="project-link">
+                Open Live Demo →
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-preview preview-split" aria-hidden="true">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-split-body">
+                <div class="split-before">Before</div>
+                <div class="split-after">After</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag">CSS Refactor</span>
+                <span class="stack">Responsive · WCAG</span>
+              </div>
+              <h3>CSS Bug Fix — Before &amp; After</h3>
+              <p>
+                Interactive case study comparing broken legacy CSS against a refactored responsive layout across Desktop and Mobile (375px) viewports.
+              </p>
+              <a href="./03-css-before-after-showcase/index.html" class="project-link">
+                Open Live Demo →
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Services</span>
+          <h2>How I Can Help Your Project</h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>CSS Bug Fixes &amp; Mobile Responsive</h3>
+            <p>Fix broken layouts, horizontal overflow, alignment glitches, and mobile breakpoints cleanly.</p>
+          </div>
+          <div class="service-card">
+            <h3>Modern Landing Pages</h3>
+            <p>Design and code fast, responsive landing pages in clean HTML5 &amp; CSS3—zero bloat.</p>
+          </div>
+          <div class="service-card">
+            <h3>Design to Code</h3>
+            <p>Convert your Figma, Canva, or image mockups into semantic, pixel-accurate frontend code.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>Alfy</strong> · Frontend &amp; UI Developer</span>
+      <span>Hire me exclusively via Fiverr</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS &amp; Responsive Refactor — Before &amp; After Case Study</title>
+  <meta
+    name="description"
+    content="Interactive Before & After case study showing how broken CSS layouts, contrast issues, and mobile overflow are transformed into clean, responsive UI."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">Case Study #03</span>
+        <span class="brand-title">CSS Bug Fix &amp; Responsive Audit</span>
+      </div>
+      <a href="#fixes" class="btn btn-outline">View 3 Key Fixes</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-header">
+          <span class="eyebrow">Before &amp; After Transformation</span>
+          <h1>From broken legacy CSS to a crisp, mobile-ready interface.</h1>
+          <p>
+            Toggle between the original buggy layout and the refactored version—then switch to Mobile (375px) to see horizontal overflow and cramped spacing disappear.
+          </p>
+        </div>
+
+        <!-- Interactive Controls -->
+        <div class="controls-bar" role="region" aria-label="Preview controls">
+          <div class="control-group" role="group" aria-label="Layout state">
+            <button type="button" class="toggle-btn" id="btnBefore" data-state="before">
+              <span class="dot dot-danger" aria-hidden="true"></span>
+              Before (Buggy CSS)
+            </button>
+            <button type="button" class="toggle-btn active" id="btnAfter" data-state="after">
+              <span class="dot dot-success" aria-hidden="true"></span>
+              After (Fixed &amp; Clean)
+            </button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Viewport size">
+            <button type="button" class="toggle-btn active" id="btnDesktop" data-viewport="desktop">
+              Desktop
+            </button>
+            <button type="button" class="toggle-btn" id="btnMobile" data-viewport="mobile">
+              Mobile (375px)
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Preview Stage -->
+        <div class="preview-stage">
+          <div class="preview-device is-after is-desktop" id="previewDevice">
+            <div class="device-chrome">
+              <div class="chrome-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="chrome-label" id="chromeLabel">
+                Showing: After (Fixed CSS · Desktop)
+              </span>
+            </div>
+
+            <!-- Target Demo Page Inside Preview -->
+            <div class="demo-canvas" id="demoCanvas">
+              <div class="demo-nav">
+                <strong class="demo-logo">NexaPay</strong>
+                <div class="demo-links">
+                  <span>Features</span>
+                  <span>Pricing</span>
+                  <span>Docs</span>
+                </div>
+                <button type="button" class="demo-cta-sm">Get Started</button>
+              </div>
+
+              <div class="demo-hero">
+                <span class="demo-pill">v3.0 API Ready</span>
+                <h2>Global payouts without hidden fees.</h2>
+                <p>
+                  Send automated vendor payouts in 40+ currencies with real-time webhook tracking and instant reconciliation.
+                </p>
+                <div class="demo-hero-btns">
+                  <button type="button" class="demo-btn-primary">Start Free</button>
+                  <button type="button" class="demo-btn-secondary">Read Docs</button>
+                </div>
+              </div>
+
+              <div class="demo-cards">
+                <div class="demo-card">
+                  <h3>0.2% FX Fee</h3>
+                  <p>Transparent mid-market rates locked at checkout.</p>
+                </div>
+                <div class="demo-card">
+                  <h3>99.99% SLA</h3>
+                  <p>Multi-region failover with instant retries.</p>
+                </div>
+                <div class="demo-card">
+                  <h3>1-Line SDK</h3>
+                  <p>Type-safe REST &amp; webhook verification.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Key Fixes Breakdown -->
+    <section class="section" id="fixes">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">What Was Fixed</span>
+          <h2>Three high-impact CSS &amp; layout improvements</h2>
+        </div>
+
+        <div class="fixes-grid">
+          <article class="fix-card">
+            <span class="fix-num">01</span>
+            <h3>Eliminated Mobile Overflow</h3>
+            <p>
+              Replaced fixed pixel widths (<code>width: 900px</code>) and rigid inline-block columns with fluid <code>CSS Grid</code> and <code>minmax(0, 1fr)</code>.
+            </p>
+            <div class="code-diff">
+              <span class="diff-del">- width: 900px; float: left;</span>
+              <span class="diff-add">+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));</span>
+            </div>
+          </article>
+
+          <article class="fix-card">
+            <span class="fix-num">02</span>
+            <h3>Accessible Contrast &amp; Type Scale</h3>
+            <p>
+              Upgraded unreadable gray-on-white text to WCAG AA contrast (<code>&gt; 7:1</code>), unified font pairing, and added clear visual hierarchy.
+            </p>
+            <div class="code-diff">
+              <span class="diff-del">- color: #b5b5b5; font-size: 11px;</span>
+              <span class="diff-add">+ color: #475569; font-size: 0.9375rem;</span>
+            </div>
+          </article>
+
+          <article class="fix-card">
+            <span class="fix-num">03</span>
+            <h3>Consistent 8px Spacing System</h3>
+            <p>
+              Removed overlapping negative margins and uneven paddings, replacing them with predictable <code>gap</code> and container rhythm.
+            </p>
+            <div class="code-diff">
+              <span class="diff-del">- margin-left: -18px; padding: 3px 41px;</span>
+              <span class="diff-add">+ display: flex; gap: 16px; padding: 24px;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Portfolio Case Study #03 · CSS Bug Fix &amp; Responsive Refactor</span>
+      <span>Built with HTML5, CSS3 &amp; Vanilla JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
