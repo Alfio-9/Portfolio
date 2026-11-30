@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EmbedUI — Interactive HTML, CSS &amp; JS Widgets &amp; Calculator Showcase</title>
+  <meta
+    name="description"
+    content="Live showcase of custom, zero-dependency HTML5, CSS3, and Vanilla JavaScript interactive calculators, pricing toggles, and UI components ready to embed anywhere."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <a href="../index.html" class="back-link" title="Back to Alfy Portfolio">← Portfolio</a>
+        <span class="brand-badge">Showcase #04</span>
+        <span class="brand-title">Interactive UI Sections &amp; Calculators</span>
+      </div>
+      <div class="topbar-actions">
+        <a href="#calculator" class="nav-pill">1. Quote Calculator</a>
+        <a href="#pricing-widget" class="nav-pill">2. Pricing Matrix</a>
+        <a href="#tabs-accordion" class="nav-pill">3. Bento &amp; FAQ</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="eyebrow">Pure HTML5 · Scoped CSS3 · Vanilla JavaScript</span>
+        <h1>Drop-in interactive widgets &amp; calculators built for conversion.</h1>
+        <p class="hero-sub">
+          Zero frameworks, zero plugin bloat, and 100% scoped CSS variables. Test the live interactive components below—ready to embed into WordPress, Webflow, Shopify, or any custom website.
+        </p>
+        <div class="hero-badges">
+          <span class="spec-chip"><span class="dot-ok"></span> &lt; 8KB Total Bundle</span>
+          <span class="spec-chip"><span class="dot-ok"></span> Scoped CSS Prefix (<code>.eui-*</code>)</span>
+          <span class="spec-chip"><span class="dot-ok"></span> Mobile &amp; Keyboard Accessible</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WIDGET 1: Interactive Quote & ROI Calculator -->
+    <section class="widget-section" id="calculator">
+      <div class="container">
+        <div class="widget-header">
+          <div>
+            <span class="widget-tag">Widget #01 · Interactive JS Calculator</span>
+            <h2>Real-Time Project Quote &amp; ROI Estimator</h2>
+          </div>
+          <div class="currency-switch" role="group" aria-label="Select currency">
+            <button type="button" class="curr-btn active" data-currency="USD" data-symbol="$" data-rate="1">$ USD</button>
+            <button type="button" class="curr-btn" data-currency="EUR" data-symbol="€" data-rate="0.92">€ EUR</button>
+            <button type="button" class="curr-btn" data-currency="GBP" data-symbol="£" data-rate="0.79">£ GBP</button>
+          </div>
+        </div>
+
+        <div class="calc-card">
+          <!-- Left: Controls -->
+          <div class="calc-controls">
+            <!-- Slider 1: Pages / Screens -->
+            <div class="control-block">
+              <div class="control-label-row">
+                <label for="pagesRange">Number of Pages / UI Sections</label>
+                <output id="pagesOutput" for="pagesRange" class="value-pill">4 sections</output>
+              </div>
+              <input
+                type="range"
+                id="pagesRange"
+                min="1"
+                max="12"
+                step="1"
+                value="4"
+                class="eui-range"
+              />
+              <div class="range-ticks">
+                <span>1 section</span>
+                <span>6 sections</span>
+                <span>12 sections</span>
+              </div>
+            </div>
+
+            <!-- Slider 2: Monthly Visitors (for ROI calculation) -->
+            <div class="control-block">
+              <div class="control-label-row">
+                <label for="trafficRange">Estimated Monthly Visitors</label>
+                <output id="trafficOutput" for="trafficRange" class="value-pill">15,000 / mo</output>
+              </div>
+              <input
+                type="range"
+                id="trafficRange"
+                min="2000"
+                max="100000"
+                step="1000"
+                value="15000"
+                class="eui-range"
+              />
+              <div class="range-ticks">
+                <span>2k</span>
+                <span>50k</span>
+                <span>100k+</span>
+              </div>
+            </div>
+
+            <!-- Tier Selector -->
+            <div class="control-block">
+              <span class="block-title">Complexity &amp; Interactivity Level</span>
+              <div class="tier-pills" role="radiogroup" aria-label="Interactivity level">
+                <button type="button" class="tier-btn" data-multiplier="1" data-days="2">
+                  <strong>Clean Static UI</strong>
+                  <span>Responsive Flexbox/Grid</span>
+                </button>
+                <button type="button" class="tier-btn active" data-multiplier="1.35" data-days="3">
+                  <strong>Interactive JS</strong>
+                  <span>Dynamic states &amp; logic</span>
+                </button>
+                <button type="button" class="tier-btn" data-multiplier="1.75" data-days="5">
+                  <strong>Custom Suite</strong>
+                  <span>Multi-step + animations</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Add-on Checkboxes -->
+            <div class="control-block">
+              <span class="block-title">Optional Add-ons</span>
+              <div class="addons-grid">
+                <label class="addon-check">
+                  <input type="checkbox" class="addon-input" value="25" data-lift="0.4" checked />
+                  <span class="addon-box"></span>
+                  <span class="addon-info">
+                    <strong>Custom Formula Logic</strong>
+                    <small data-addon-price="25">+$25</small>
+                  </span>
+                </label>
+
+                <label class="addon-check">
+                  <input type="checkbox" class="addon-input" value="20" data-lift="0.3" />
+                  <span class="addon-box"></span>
+                  <span class="addon-info">
+                    <strong>Dark / Light Theme Toggle</strong>
+                    <small data-addon-price="20">+$20</small>
+                  </span>
+                </label>
+
+                <label class="addon-check">
+                  <input type="checkbox" class="addon-input" value="15" data-lift="0.25" checked />
+                  <span class="addon-box"></span>
+                  <span class="addon-info">
+                    <strong>CMS Embed Guide</strong>
+                    <small data-addon-price="15">+$15</small>
+                  </span>
+                </label>
+
+                <label class="addon-check">
+                  <input type="checkbox" class="addon-input" value="30" data-lift="0.35" />
+                  <span class="addon-box"></span>
+                  <span class="addon-info">
+                    <strong>Express 24h Turnaround</strong>
+                    <small data-addon-price="30">+$30</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Summary Output -->
+          <aside class="calc-summary" aria-live="polite">
+            <div class="summary-top">
+              <span class="summary-label">Estimated Build Investment</span>
+              <div class="summary-price-row">
+                <span class="summary-price" id="totalPrice">$148</span>
+                <span class="summary-once">one-time build</span>
+              </div>
+              <p class="summary-note">
+                100% hand-coded HTML5, scoped CSS3 &amp; vanilla JS with zero recurring plugin fees.
+              </p>
+            </div>
+
+            <div class="summary-metrics">
+              <div class="metric-box">
+                <span class="metric-label">Est. Turnaround</span>
+                <strong class="metric-val" id="deliveryDays">4 Days</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">Conversion Lift</span>
+                <strong class="metric-val text-emerald" id="convLift">+1.85%</strong>
+              </div>
+              <div class="metric-box full">
+                <span class="metric-label">Projected Extra Leads / Month</span>
+                <strong class="metric-val text-accent" id="extraLeads">+278 leads / mo</strong>
+              </div>
+            </div>
+
+            <div class="breakdown-list">
+              <div class="breakdown-row">
+                <span>Base UI &amp; Layout (<span id="brkSections">4</span> sections)</span>
+                <strong id="brkBasePrice">$108</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>Selected Interactive Add-ons</span>
+                <strong id="brkAddonsPrice">$40</strong>
+              </div>
+              <div class="breakdown-row highlight">
+                <span>Annual SaaS Plugin Savings</span>
+                <strong id="brkSavings">$240 / yr saved</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn-copy-quote" id="copyQuoteBtn">
+              Copy Estimate Breakdown
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- WIDGET 2: Interactive Pricing Table with Billing Toggle & Seat Slider -->
+    <section class="widget-section section-alt" id="pricing-widget">
+      <div class="container">
+        <div class="widget-header">
+          <div>
+            <span class="widget-tag">Widget #02 · Dynamic Pricing Table</span>
+            <h2>Interactive SaaS Pricing Matrix with Billing &amp; Seat Controls</h2>
+          </div>
+
+          <div class="billing-toggle-wrap">
+            <span class="bill-label active" id="lblMonthly">Monthly</span>
+            <button
+              type="button"
+              class="switch-pill"
+              id="billingSwitch"
+              role="switch"
+              aria-checked="false"
+              aria-label="Toggle annual billing discount"
+            >
+              <span class="switch-thumb"></span>
+            </button>
+            <span class="bill-label" id="lblAnnual">
+              Annual <em class="save-badge">Save 20%</em>
+            </span>
+          </div>
+        </div>
+
+        <div class="seat-bar">
+          <div class="seat-bar-info">
+            <strong>Active Team Seats: <span id="seatCountLabel" class="accent-num">5 users</span></strong>
+            <span>Drag slider to preview dynamic per-seat tier scaling</span>
+          </div>
+          <input
+            type="range"
+            id="seatSlider"
+            min="1"
+            max="25"
+            value="5"
+            class="eui-range seat-range"
+            aria-label="Active team seats"
+          />
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Starter -->
+          <article class="price-card">
+            <div class="price-card-head">
+              <span class="plan-name">Starter UI</span>
+              <p>For solo founders launching a clean landing page or tool.</p>
+            </div>
+            <div class="price-amount-row">
+              <span class="price-num" data-base="19" data-seat="3">$34</span>
+              <span class="price-period">/ month</span>
+            </div>
+            <p class="price-billed" data-billed-note>Billed monthly · Includes 5 seats</p>
+            <ul class="price-features">
+              <li>Responsive HTML5 &amp; CSS3 layout</li>
+              <li>Scoped CSS custom variables</li>
+              <li>WCAG AA contrast &amp; keyboard support</li>
+              <li>Ready for Webflow, WP &amp; Shopify</li>
+            </ul>
+            <button type="button" class="price-cta">Select Starter Plan</button>
+          </article>
+
+          <!-- Growth (Featured) -->
+          <article class="price-card featured">
+            <span class="popular-ribbon">Most Popular</span>
+            <div class="price-card-head">
+              <span class="plan-name">Growth Interactive</span>
+              <p>For teams embedding interactive calculators &amp; dynamic widgets.</p>
+            </div>
+            <div class="price-amount-row">
+              <span class="price-num" data-base="49" data-seat="6">$79</span>
+              <span class="price-period">/ month</span>
+            </div>
+            <p class="price-billed" data-billed-note>Billed monthly · Includes 5 seats</p>
+            <ul class="price-features">
+              <li>Everything in Starter UI</li>
+              <li>Custom JavaScript formula engine</li>
+              <li>Multi-currency &amp; real-time outputs</li>
+              <li>Zero external library dependencies</li>
+            </ul>
+            <button type="button" class="price-cta primary">Select Growth Plan</button>
+          </article>
+
+          <!-- Scale -->
+          <article class="price-card">
+            <div class="price-card-head">
+              <span class="plan-name">Scale Custom Suite</span>
+              <p>Multi-widget systems with custom states and analytics hooks.</p>
+            </div>
+            <div class="price-amount-row">
+              <span class="price-num" data-base="99" data-seat="10">$149</span>
+              <span class="price-period">/ month</span>
+            </div>
+            <p class="price-billed" data-billed-note>Billed monthly · Includes 5 seats</p>
+            <ul class="price-features">
+              <li>Up to 3 connected UI components</li>
+              <li>Custom event callbacks &amp; form hooks</li>
+              <li>Dark / Light mode adaptive tokens</li>
+              <li>Priority architecture &amp; code review</li>
+            </ul>
+            <button type="button" class="price-cta">Select Scale Plan</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WIDGET 3: Filterable Bento Component Library + Accessible FAQ Accordion -->
+    <section class="widget-section" id="tabs-accordion">
+      <div class="container">
+        <div class="split-showcase">
+          <!-- Left: Filterable Bento Tabs -->
+          <div class="bento-showcase">
+            <span class="widget-tag">Widget #03 · Filterable Bento Grid</span>
+            <h2>Drop-In UI Component Catalog</h2>
+            <p class="section-desc">
+              Filter components by category to inspect the responsive cards and clean code snippets.
+            </p>
+
+            <div class="filter-tabs" role="tablist" aria-label="Component category filter">
+              <button type="button" class="filter-btn active" data-filter="all">All Widgets (4)</button>
+              <button type="button" class="filter-btn" data-filter="calc">Calculators</button>
+              <button type="button" class="filter-btn" data-filter="layout">Bento &amp; Pricing</button>
+              <button type="button" class="filter-btn" data-filter="nav">Interactive UI</button>
+            </div>
+
+            <div class="mini-bento-grid" id="bentoGrid">
+              <article class="mini-card" data-category="calc">
+                <div class="mini-card-top">
+                  <span class="mini-badge">Vanilla JS</span>
+                  <code>2.4 KB</code>
+                </div>
+                <h3>ROI &amp; Mortgage Sliders</h3>
+                <p>Real-time range sliders with instant math breakdown and copyable summary.</p>
+              </article>
+
+              <article class="mini-card" data-category="layout">
+                <div class="mini-card-top">
+                  <span class="mini-badge">CSS Grid</span>
+                  <code>1.8 KB</code>
+                </div>
+                <h3>Responsive Bento Feature Grid</h3>
+                <p>Auto-fit CSS Grid cards with subtle hover spotlight and mobile stacking.</p>
+              </article>
+
+              <article class="mini-card" data-category="layout">
+                <div class="mini-card-top">
+                  <span class="mini-badge">Pricing UI</span>
+                  <code>2.1 KB</code>
+                </div>
+                <h3>Monthly / Annual Pricing Matrix</h3>
+                <p>Accessible toggle switch with animated price transitions and discount badges.</p>
+              </article>
+
+              <article class="mini-card" data-category="nav">
+                <div class="mini-card-top">
+                  <span class="mini-badge">ARIA Ready</span>
+                  <code>1.5 KB</code>
+                </div>
+                <h3>Multi-Step Form &amp; FAQ Accordion</h3>
+                <p>Smooth keyboard-friendly accordions, tabs, and step indicators.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Interactive FAQ Accordion -->
+          <div class="faq-showcase">
+            <span class="widget-tag">Widget #04 · Scoped FAQ Accordion</span>
+            <h2>Technical Integration FAQ</h2>
+            <p class="section-desc">
+              Click any question below to test the accessible accordion component.
+            </p>
+
+            <div class="accordion-list" id="faqAccordion">
+              <div class="acc-item is-open">
+                <button type="button" class="acc-trigger" aria-expanded="true">
+                  <span>Will this widget conflict with my existing website CSS?</span>
+                  <span class="acc-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="acc-panel">
+                  <p>
+                    Never. Every stylesheet uses scoped class prefixes (like <code>.eui-*</code>) and encapsulated CSS custom properties so it drops cleanly into WordPress, Webflow, Shopify, or custom pages without overriding your site styles.
+                  </p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span>Do I need React, jQuery, or external libraries?</span>
+                  <span class="acc-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="acc-panel" hidden>
+                  <p>
+                    Zero dependencies. Everything runs on semantic HTML5, modern CSS3 (Flexbox &amp; Grid), and pure vanilla JavaScript—keeping page speed scores at 99–100.
+                  </p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span>How do you build custom price or ROI calculators?</span>
+                  <span class="acc-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="acc-panel" hidden>
+                  <p>
+                    Share your input fields (sliders, toggles, checkboxes) and your pricing formula or spreadsheet. I convert the exact math into a real-time interactive interface tested down to 375px mobile screens.
+                  </p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span>How is the final component delivered?</span>
+                  <span class="acc-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="acc-panel" hidden>
+                  <p>
+                    You receive both a clean, well-organized ZIP archive (<code>index.html</code>, <code>style.css</code>, <code>script.js</code>) and a ready-to-paste embed snippet for your CMS.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Portfolio Showcase #04 · Custom HTML, CSS &amp; JavaScript UI Components &amp; Calculators</span>
+      <a href="../index.html" class="footer-back">← Back to Alfy Portfolio Hub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
