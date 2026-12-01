@@ -1126,3 +1126,31 @@ button {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Floating Back to Portfolio Pill */
+.back-to-portfolio {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background-color: rgba(17, 17, 22, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  transition: transform var(--transition), border-color var(--transition), background-color var(--transition);
+}
+
+.back-to-portfolio:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-bright);
+  background-color: var(--bg-surface);
+}
